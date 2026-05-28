@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rejane Santos | Nutricionista</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=400;500;600;700&display=swap" rel="stylesheet"/>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] },
+          colors: {
+            rejane: {
+              bg: '#fdfcfb', /* Off-white Sutil e Elegante */
+              card: '#f8f4f0', /* Areia Rosado / Acolhedor */
+              brand: '#5c1d24', /* Vinho / Marsala Premium (Maturidade e Elegância) */
+              brandHover: '#421217',
+              accent: '#d4af37', /* Toque de Ouro / Autoridade */
+              text: '#2c181a', /* Marrom Escuro Quente */
+              muted: '#7c6668' /* Cinza Acetinado */
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+    .reveal.active { opacity: 1; transform: translateY(0); }
+    .text-gradient { background: linear-gradient(to right, #5c1d24, #a34853); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  </style>
+</head>
+<body class="bg-rejane-bg text-rejane-text font-sans antialiased selection:bg-rejane-brand/10 selection:text-rejane-brand">
+
+  <!-- HEADER -->
+  <header class="fixed top-0 w-full z-50 bg-[#fdfcfb]/80 backdrop-blur-md border-b border-rejane-brand/5">
+    <div class="max-w-7xl mx-auto px-6 sm:px-12 h-24 flex items-center justify-between">
+      <div class="text-xl font-bold tracking-tight text-rejane-text">
+        Rejane Santos <span class="text-rejane-brand/70 text-xs block font-medium tracking-wider normal-case">Nutrição Especializada Mulheres 40+</span>
+      </div>
+      <a href="https://chat.whatsapp.com/HCougENJBib3B9v3g46Hvu?mode=gi_t&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnGhgBJcDjSD1_IsW7o-l9OTkmwJTpp9a2jlhL8rq2musUQm7Ov3niQ3EMbe0_aem_UEVkw3HuLNwO0z8UYRtq6Q" target="_blank" class="bg-rejane-brand hover:bg-rejane-brandHover text-white text-xs sm:text-sm font-semibold px-6 py-3 rounded-full tracking-wide transition-all duration-300 transform hover:scale-105 active:scale-95 shadow-sm">
+        Entrar no Grupo VIP
+      </a>
+    </div>
+  </header>
+
+  <!-- DOBRA 1: HERO -->
+  <section class="pt-32 pb-20 lg:pt-40 lg:pb-24 px-6 max-w-7xl mx-auto min-h-screen flex flex-col justify-center items-center">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center w-full">
+      
+      <!-- Coluna Textos -->
+      <div class="reveal active text-center lg:text-left lg:col-span-7">
+        <span class="inline-block bg-rejane-brand/5 text-rejane-brand border border-rejane-brand/10 text-xs sm:text-sm font-medium tracking-wider px-5 py-2 rounded-full mb-6">
+          Método Validado com +3.000 Pacientes
+        </span>
+        
+        <h1 class="text-4xl sm:text-5xl lg:text-5xl xl:text-6xl font-bold tracking-tight text-rejane-text leading-[1.15] mb-6 max-w-2xl mx-auto lg:mx-0">
+          Ajudo mulheres 40+ a emagrecer, <span class="text-gradient inline-block lg:block">mesmo na menopausa.</span>
+        </h1>
+        
+        <p class="text-rejane-muted text-base sm:text-lg lg:text-xl mb-10 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+          Chega de sofrer com aquela barriga que não diminui e com o cansaço constante. Descubra como destravar o seu metabolismo nesta fase da vida e recupere sua vitalidade, saúde e autoestima de forma definitiva.
+        </p>
+        
+        <div class="mb-4 lg:mb-0">
+          <a href="https://chat.whatsapp.com/HCougENJBib3B9v3g46Hvu?mode=gi_t&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnGhgBJcDjSD1_IsW7o-l9OTkmwJTpp9a2jlhL8rq2musUQm7Ov3niQ3EMbe0_aem_UEVkw3HuLNwO0z8UYRtq6Q" target="_blank" class="inline-flex items-center justify-center w-full sm:w-auto gap-3 bg-rejane-brand hover:bg-rejane-brandHover text-white font-semibold text-base tracking-wide px-10 py-5 rounded-full shadow-lg shadow-rejane-brand/10 transition-all duration-300 transform hover:-translate-y-0.5">
+            <i data-lucide="users" class="w-5 h-5"></i> Quero Entrar no Grupo VIP Gratuitamente
+          </a>
+        </div>
+      </div>
+
+      <!-- Coluna Imagem -->
+      <div class="reveal active flex justify-center lg:justify-end lg:col-span-5 mb-6 lg:mb-0">
+        <div class="relative inline-block">
+          <div class="absolute inset-0 bg-rejane-brand/5 rounded-full blur-3xl pointer-events-none"></div>
+          <img 
+            src="rejane-santos.webp" 
+            alt="Rejane Santos Nutricionista" 
+            class="relative mx-auto w-64 h-64 sm:w-80 sm:h-80 lg:w-[380px] lg:h-[380px] xl:w-[420px] xl:h-[420px] rounded-full object-cover border-8 border-white shadow-xl transition-transform duration-500 hover:scale-102"
+          />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DOBRA 2: AS DORES DO PACIENTE -->
+  <section class="py-32 px-6 bg-rejane-card border-y border-rejane-brand/5">
+    <div class="max-w-6xl mx-auto text-center">
+      <div class="reveal max-w-2xl mx-auto mb-20">
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-6 text-rejane-text">
+          Você sente que o seu corpo <span class="text-rejane-brand">mudou depois dos 40?</span>
+        </h2>
+        <p class="text-rejane-muted text-lg leading-relaxed">
+          Com a chegada da menopausa e as alterações hormonais, as dietas tradicionais que funcionavam antes simplesmente deixam de dar resultado. O problema não é você, é a estratégia errada para a sua fase atual.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+        <div class="reveal bg-[#fdfcfb] p-10 rounded-2xl border border-rejane-brand/5 shadow-sm group hover:border-rejane-brand/20 transition-all">
+          <div class="w-12 h-12 rounded-full bg-rejane-brand/5 text-rejane-brand flex items-center justify-center mb-6">
+            <i data-lucide="flame" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-4 text-rejane-text">Barriga que Não Dimui</h3>
+          <p class="text-rejane-muted leading-relaxed">O acúmulo de gordura na região abdominal torna-se muito mais resistente devido à queda do estrogênio. Exercícios exaustivos e passar fome não resolvem esse bloqueio hormonal.</p>
+        </div>
+
+        <div class="reveal bg-[#fdfcfb] p-10 rounded-2xl border border-rejane-brand/5 shadow-sm group hover:border-rejane-brand/20 transition-all">
+          <div class="w-12 h-12 rounded-full bg-rejane-brand/5 text-rejane-brand flex items-center justify-center mb-6">
+            <i data-lucide="battery-low" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-4 text-rejane-text">Cansaço Constante</h3>
+          <p class="text-rejane-muted leading-relaxed">Acordar já sem energia, arrastar-se ao longo do dia e sofrer com picos de fadiga mental. O metabolismo lento drena sua vitalidade, afetando o seu humor e o seu foco.</p>
+        </div>
+
+        <div class="reveal bg-[#fdfcfb] p-10 rounded-2xl border border-rejane-brand/5 shadow-sm group hover:border-rejane-brand/20 transition-all">
+          <div class="w-12 h-12 rounded-full bg-rejane-brand/5 text-rejane-brand flex items-center justify-center mb-6">
+            <i data-lucide="sparkles" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-4 text-rejane-text">Perda da Autoestima</h3>
+          <p class="text-rejane-muted leading-relaxed">Olhar no espelho ou experimentar roupas antigas e não se reconhecer mais. Sentir que perdeu o controle sobre o próprio corpo e aceitar que "é assim mesmo por causa da idade". Não precisa ser assim.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOBRA 3: O PERIGO DE DIETAS GENÉRICAS -->
+  <section class="py-32 px-6 max-w-5xl mx-auto">
+    <div class="reveal text-center max-w-3xl mx-auto mb-16">
+      <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-6 text-rejane-text">
+        O erro das soluções genéricas <span class="text-rejane-brand">após os 40 anos</span>
+      </h2>
+      <p class="text-rejane-muted text-lg leading-relaxed">
+        Seguir cardápios feitos para jovens de 20 anos ou cortar carboidratos radicalmente só vai estressar ainda mais o seu sistema hormonal, piorando os sintomas da menopausa.
+      </p>
+    </div>
+
+    <div class="space-y-6">
+      <div class="reveal flex flex-col sm:flex-row items-start gap-6 bg-stone-50 p-8 rounded-2xl border border-rejane-brand/10">
+        <div class="w-10 h-10 rounded-full bg-rejane-brand/5 text-rejane-brand flex items-center justify-center shrink-0 mx-auto sm:mx-0">
+          <i data-lucide="alert-triangle" class="w-5 h-5"></i>
+        </div>
+        <div class="text-center sm:text-left">
+          <h3 class="text-lg font-semibold text-rejane-text mb-2">Dietas restritivas desaceleram ainda mais seu metabolismo</h3>
+          <p class="text-rejane-muted text-sm sm:text-base">Passar fome faz o seu corpo entender que está em perigo, estocando justamente a gordura da barriga para proteção e destruindo sua pouca massa magra restante.</p>
+        </div>
+      </div>
+
+      <div class="reveal flex flex-col sm:flex-row items-start gap-6 bg-stone-50 p-8 rounded-2xl border border-rejane-brand/10">
+        <div class="w-10 h-10 rounded-full bg-rejane-brand/5 text-rejane-brand flex items-center justify-center shrink-0 mx-auto sm:mx-0">
+          <i data-lucide="heart-pulse" class="w-5 h-5"></i>
+        </div>
+        <div class="text-center sm:text-left">
+          <h3 class="text-lg font-semibold text-rejane-text mb-2">Ignorar a regulação hormonal e do sono</h3>
+          <p class="text-mariana-muted text-sm sm:text-base">Sem ajustar nutrientes estratégicos que combatem os fogachos (calorões), melhoram a qualidade do sono e controlam o cortisol, o emagrecimento simplesmente não acontece.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOBRA 4: MÉTODO DA REJANE -->
+  <section class="py-32 px-6 bg-rejane-card border-y border-rejane-brand/5">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+        
+        <div class="reveal order-2 md:order-1 bg-[#fdfcfb] p-10 sm:p-12 rounded-2xl border border-rejane-brand/5 shadow-sm relative overflow-hidden">
+          <h4 class="text-xl font-bold mb-8 text-rejane-brand">Pilares do Método 40+</h4>
+          <ul class="space-y-6">
+            <li class="flex items-start gap-4">
+              <div class="mt-1 bg-rejane-brand text-white rounded-full p-1"><i data-lucide="check" class="w-3.5 h-3.5 text-white"></i></div>
+              <p class="text-rejane-text/90"><strong>Modulação Metabólica e Hormonal:</strong> Nutrição planejada especificamente para reequilibrar o corpo feminino na maturidade.</p>
+            </li>
+            <li class="flex items-start gap-4">
+              <div class="mt-1 bg-rejane-brand text-white rounded-full p-1"><i data-lucide="check" class="w-3.5 h-3.5 text-white"></i></div>
+              <p class="text-rejane-text/90"><strong>Combate à Gordura Abdominal:</strong> Alimentos e combinações estratégicas para atingir a gordura visceral de forma eficiente.</p>
+            </li>
+            <li class="flex items-start gap-4">
+              <div class="mt-1 bg-rejane-brand text-white rounded-full p-1"><i data-lucide="check" class="w-3.5 h-3.5 text-white"></i></div>
+              <p class="text-rejane-text/90"><strong>Resgate de Energia e Vitalidade:</strong> Protocolos práticos que eliminam o cansaço crônico e devolvem o bem-estar diário.</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="order-1 md:order-2 space-y-8">
+          <div class="reveal">
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-6">
+              Mais de <span class="text-gradient">3.000 vidas transformadas</span> pelo Brasil.
+            </h2>
+            <p class="text-rejane-muted text-lg leading-relaxed">
+              Ao longo da minha trajetória, validei um método focado única e exclusivamente na biologia e na rotina de mulheres maduras. Minha missão é te mostrar que a menopausa não é o fim da sua beleza, do seu corpo ideal ou da sua energia, mas sim o início de uma nova fase cheia de poder e saúde.
+            </p>
+          </div>
+          
+          <div class="reveal flex gap-5 items-start">
+            <div class="w-12 h-12 rounded-full bg-rejane-brand/5 text-rejane-brand flex items-center justify-center shrink-0">
+              <i data-lucide="heart" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold mb-1 text-rejane-text">Alinhamento de Saúde & Beleza</h3>
+              <p class="text-rejane-muted text-sm sm:text-base">Acompanhamento integrativo que reflete na sua estética, na redução de medidas e, principalmente, na sua saúde e longevidade.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOBRA 5: QUALIFICAÇÃO DE PÚBLICO -->
+  <section class="py-32 px-6 max-w-6xl mx-auto">
+    <div class="reveal text-center max-w-2xl mx-auto mb-20">
+      <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4 text-rejane-text">
+        Este grupo VIP é <span class="text-rejane-brand">para você?</span>
+      </h2>
+      <p class="text-rejane-muted text-base sm:text-lg">
+        Descubra se você está pronta para viver a sua melhor transformação física e metabólica.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+      <div class="reveal bg-rejane-card p-8 rounded-2xl border border-rejane-brand/5">
+        <h3 class="text-lg font-bold text-rejane-brand uppercase tracking-wider mb-6 flex items-center gap-2">
+          <i data-lucide="check-circle" class="w-5 h-5"></i> É feito exatamente para você que:
+        </h3>
+        <ul class="space-y-4 text-sm sm:text-base text-rejane-muted">
+          <li class="flex items-start gap-2">✔ Tem mais de 40 anos e sente o metabolismo travado e lento.</li>
+          <li class="flex items-start gap-2">✔ Sofre com oscilações de humor, calorões ou insônia constante.</li>
+          <li class="flex items-start gap-2">✔ Quer reduzir medidas abdominais sem fazer loucuras ou passar fome.</li>
+          <li class="flex items-start gap-2">✔ Deseja um método validado passo a passo por quem entende de mulheres maduras.</li>
+        </ul>
+      </div>
+
+      <div class="reveal bg-rejane-card p-8 rounded-2xl border border-black/5 opacity-70">
+        <h3 class="text-lg font-bold text-gray-500 uppercase tracking-wider mb-6 flex items-center gap-2">
+          <i data-lucide="x-circle" class="w-5 h-5 text-gray-400"></i> Não é o que você procura se:
+        </h3>
+        <ul class="space-y-4 text-sm sm:text-base text-rejane-muted">
+          <li class="flex items-start gap-2">✕ Procura fórmulas mágicas, medicamentos perigosos ou shakes milagrosos.</li>
+          <li class="flex items-start gap-2">✕ Não quer se comprometer em aplicar orientações focadas em saúde real.</li>
+          <li class="flex items-start gap-2">✕ Acredita que milagres acontecem da noite para o dia sem nenhuma constância.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOBRA 6: CTA FINAL -->
+  <section class="py-32 px-6 bg-rejane-card text-center border-t border-rejane-brand/5">
+    <div class="reveal max-w-3xl mx-auto">
+      <h2 class="text-3xl sm:text-5xl font-bold tracking-tight mb-8 leading-tight text-rejane-text">
+        Entre no Grupo VIP e garanta a sua <span class="text-rejane-brand">vaga exclusiva.</span>
+      </h2>
+      <p class="text-rejane-muted text-lg sm:text-xl mb-12 leading-relaxed">
+        As vagas para o nosso acompanhamento monitorado e as informações exclusivas são liberadas diretamente na nossa comunidade fechada do WhatsApp. Clique abaixo e faça parte agora mesmo.
+      </p>
+
+      <div class="flex flex-col items-center gap-4">
+        <a href="https://chat.whatsapp.com/HCougENJBib3B9v3g46Hvu?mode=gi_t&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnGhgBJcDjSD1_IsW7o-l9OTkmwJTpp9a2jlhL8rq2musUQm7Ov3niQ3EMbe0_aem_UEVkw3HuLNwO0z8UYRtq6Q" target="_blank" class="inline-flex items-center gap-3 bg-rejane-brand hover:bg-rejane-brandHover text-white font-semibold text-base tracking-wide px-12 py-5 rounded-full shadow-lg shadow-rejane-brand/10 transition-all duration-300 transform hover:-translate-y-0.5">
+          <i data-lucide="message-square" class="w-5 h-5"></i> Quero Entrar no Grupo VIP do WhatsApp
+        </a>
+        <div class="flex items-center gap-2 text-rejane-brand text-xs uppercase tracking-wider font-semibold mt-2">
+          <span class="w-1.5 h-1.5 bg-rejane-brand rounded-full animate-ping"></span>
+          Acompanhamento Online • Comunidade Direcionada para Mulheres 40+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-12 text-center text-xs text-rejane-muted bg-[#fdfcfb] border-t border-rejane-brand/5">
+    <p>&copy; 2026 Rejane Santos | Nutricionista Especializada | Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { 
+        if(e.isIntersecting) { 
+          e.target.classList.add('active'); 
+          observer.unobserve(e.target); 
+        } 
+      });
+    }, { threshold: 0.1 });
+    
+    reveals.forEach(r => observer.observe(r));
+  </script>
+</body>
+</html>
